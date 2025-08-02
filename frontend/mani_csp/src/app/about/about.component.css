@@ -1,0 +1,53 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+.section {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  transition: background 1s ease-in-out;
+}
+#section1 {
+  background-image: url('https://english.mathrubhumi.com/image/contentid/policy:1.5148592:1644582764/image.jpg?$p=0f6e831&f=4x3&w=1080&q=0.8');
+}
+#section2 {
+  background-image: url('https://media.licdn.com/dms/image/D4E12AQGaAXvMh0V8rQ/article-cover_image-shrink_720_1280/0/1692098536313?e=2147483647&v=beta&t=TnRjaCEFy689Kjt6FD1gdz67v0RuytM9NnN0H4Ux0tk');
+}
+#section3 {
+  background-image: url('https://cdn.prod.website-files.com/62e8df21cffc5e12a4b7541b/65087c90057b17c855b6d834_types%20of%20farming.jpg');
+}
+#section4 {
+  background-image: url('https://www.morebusiness.com/wp-content/uploads/2011/10/website-people-1024x433.jpg');
+}
+.content {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  max-width: 800px;
+  text-align: center;
+}
+.footer {
+  background: #09ac0f;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+.footer .creator-info {
+  margin-top: 20px;
+}
+.b{
+  color:rgb(48, 13, 250);
+  font-size: 35px;
+  font-family: verdana;
+  font-weight: bold;
+}
+

@@ -1,0 +1,116 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #007bff;;
+  border-radius: 9px;
+}
+
+li {
+  float: right;
+}
+
+li a {
+  display: block;
+  color: whitesmoke;
+  text-align: center;
+  padding: 25px 20px;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: georgia;
+}
+
+li a:hover {
+  background-color:rgb(223, 211, 203);
+  color: black;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.top-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  position: fixed;
+  width: 150px;
+  z-index: 1000;
+}
+
+.menu-icon {
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #007bff;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidebar.active {
+  width: 250px;
+}
+
+.sidebar a {
+  padding: 25px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: rgb(223, 211, 203);
+  color: black;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 25px;
+  font-size: 36px;
+  cursor: pointer;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin:0px;
+  padding: 0px;
+
+}
+button a{
+
+    display: block;
+    color: whitesmoke;
+    text-align: center;
+    font-size: 18px;
+    padding: 25px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    font-family: georgia;
+  }
+  
+
+
+button:hover {
+  background-color:  rgb(223, 211, 203);
+}

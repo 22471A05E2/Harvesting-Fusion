@@ -1,0 +1,30 @@
+<div class="top-menu">
+  <div class="menu-icon" (click)="toggleSidebar()">
+    &#9776; <!-- Menu Icon (three lines) -->
+  </div>
+</div>
+<div class="sidebar" [class.active]="isSidebarOpen">
+  <div class="close-btn" (click)="toggleSidebar()">
+    &times; <!-- Close Icon (cross) -->
+  </div>
+  <a routerLink="/home">HOME</a>
+  <a routerLink="/login">LOGIN</a>
+  <a routerLink="/register">REGISTRATION</a>
+  <a routerLink="/about">ABOUT</a>
+  <a routerLink="/contact">CONTACT</a>
+  <a routerLink="/data">CRUD</a>
+  <button><a routerLink="/login">LOGOUT</a></button>
+  
+</div>
+<ul>
+  <li><button><a routerLink="/login">LOGOUT</a></button></li>
+  <li><a routerLink="/data">CRUD</a></li>
+  <li><a routerLink="/contact">CONTACT</a></li>
+  <li><a routerLink="/about">ABOUT</a></li>
+  <li><a routerLink="/register">REGISTRATION</a></li>
+  <li><a routerLink="/login">LOGIN</a></li>
+  <li><a routerLink="/home">HOME</a></li>
+  
+</ul>
+
+

@@ -1,0 +1,81 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+.background {
+  background-image: url('https://img.freepik.com/premium-photo/maximizing-water-efficiency-agriculture-through-smart-irrigation-systems-concept-smart-irrigation-agricultural-efficiency-water-conservation-technology-farming-sustainable-agriculture_864588-59664.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden;
+}
+.text-box {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-50px);
+  opacity: 0;
+  animation: slideIn 1s ease-out forwards, fadeIn 2s ease-out forwards 0.5s;
+  transition: all 0.3s ease-in-out;
+}
+.text-box:hover {
+  transform: scale(1.05) translateY(-50px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.text-box h1 {
+  font-family: 'Georgia', serif;
+  font-size: 2.5em;
+  margin: 0;
+  color:black;
+  animation: fadeInDown 1s ease-out forwards 1s;
+}
+.text-box p {
+  font-family: verdana;
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: #1c1b1b;
+  animation: fadeInUp 1s ease-out forwards 1.5s;
+}
+
+@keyframes slideIn {
+  to {
+      transform: translateY(0);
+      opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  to {
+      opacity: 1;
+  }
+}
+@keyframes fadeInDown {
+  0% {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+@keyframes fadeInUp {
+  0% {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
